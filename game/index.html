@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Bay Karts — sunset kart racing</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1b1030; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+           background: #2a1a4a; box-shadow: 0 0 60px rgba(0,0,0,.6); cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script src="src/track.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/items.js"></script>
+<script src="src/karts.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
